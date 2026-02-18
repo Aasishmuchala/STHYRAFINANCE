@@ -1,0 +1,463 @@
+/* ─── Reset & Base ─────────────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #f0f2f5;
+  color: #374151;
+}
+
+/* ─── Layout ──────────────────────────────────────────────────── */
+.ant-layout {
+  height: 100vh;
+}
+
+/* ─── Sidebar (dark navy) ─────────────────────────────────────── */
+.sthyra-sider {
+  background: #0f1629 !important;
+  border-right: none !important;
+}
+
+.sider-logo {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  gap: 10px;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  background: #0a1020;
+}
+
+.sider-logo-icon {
+  width: 32px;
+  height: 32px;
+  background: #2563eb;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 800;
+  color: white;
+  flex-shrink: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.sider-logo-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.sider-logo-text .brand {
+  font-size: 13px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0.02em;
+}
+
+.sider-logo-text .tagline {
+  font-size: 10px;
+  color: #64748b;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* ─── Sidebar Menu ────────────────────────────────────────────── */
+.sthyra-menu {
+  background: #0f1629 !important;
+  border-right: none !important;
+  padding: 8px 12px;
+  margin-top: 8px;
+}
+
+.sthyra-menu .ant-menu-item {
+  border-radius: 6px !important;
+  margin-bottom: 2px !important;
+  height: 40px !important;
+  line-height: 40px !important;
+  color: #94a3b8 !important;
+  font-size: 13.5px;
+  font-weight: 500;
+}
+
+.sthyra-menu .ant-menu-item:hover {
+  color: #e2e8f0 !important;
+  background: #1e2a4a !important;
+}
+
+.sthyra-menu .ant-menu-item-selected {
+  background: #2563eb !important;
+  color: #ffffff !important;
+}
+
+.sthyra-menu .ant-menu-item-selected .ant-menu-item-icon,
+.sthyra-menu .ant-menu-item-selected .anticon {
+  color: #ffffff !important;
+}
+
+.sthyra-menu .anticon {
+  font-size: 15px !important;
+}
+
+/* ─── Top Header ──────────────────────────────────────────────── */
+.sthyra-header {
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  height: 56px;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+}
+
+.header-breadcrumb {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0f1629;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.header-badge {
+  font-size: 12px;
+  color: #6b7280;
+  background: #f3f4f6;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-weight: 500;
+}
+
+/* ─── Main Content ────────────────────────────────────────────── */
+.sthyra-content {
+  background: #f0f2f5;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.page-content {
+  padding: 24px;
+  max-width: 1600px;
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.page-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0f1629;
+  margin: 0 !important;
+}
+
+.page-subtitle {
+  font-size: 13px;
+  color: #6b7280;
+  margin-top: 2px;
+}
+
+/* ─── Corporate Cards ─────────────────────────────────────────── */
+.stat-card {
+  border-radius: 8px !important;
+  border: 1px solid #e5e7eb !important;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04) !important;
+  transition: box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08) !important;
+}
+
+.kpi-card {
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  background: #ffffff;
+  padding: 20px 24px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+  transition: box-shadow 0.2s ease;
+}
+
+.kpi-card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.kpi-label {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #6b7280;
+  margin-bottom: 8px;
+}
+
+.kpi-value {
+  font-size: 26px;
+  font-weight: 700;
+  color: #0f1629;
+  line-height: 1;
+  margin-bottom: 6px;
+}
+
+.kpi-delta {
+  font-size: 12px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.kpi-delta.positive { color: #16a34a; }
+.kpi-delta.negative { color: #dc2626; }
+.kpi-delta.neutral  { color: #6b7280; }
+
+.kpi-accent-bar {
+  height: 3px;
+  border-radius: 3px;
+  margin-bottom: 14px;
+}
+
+/* ─── Chart Cards ─────────────────────────────────────────────── */
+.chart-card {
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  background: #ffffff;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+
+.chart-card .ant-card-head {
+  border-bottom: 1px solid #f3f4f6;
+  padding: 0 20px;
+  min-height: 48px;
+  font-weight: 600;
+  font-size: 14px;
+  color: #0f1629;
+}
+
+.chart-card .ant-card-body {
+  padding: 20px;
+}
+
+/* ─── Tables ──────────────────────────────────────────────────── */
+.ant-table-wrapper {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.ant-table-thead > tr > th {
+  background: #f8fafc !important;
+  color: #374151 !important;
+  font-weight: 600 !important;
+  font-size: 12px !important;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-bottom: 1px solid #e5e7eb !important;
+  padding: 10px 16px !important;
+}
+
+.ant-table-tbody > tr > td {
+  padding: 12px 16px !important;
+  border-bottom: 1px solid #f3f4f6 !important;
+  font-size: 13.5px;
+}
+
+.ant-table-tbody > tr:last-child > td {
+  border-bottom: none !important;
+}
+
+.ant-table-tbody > tr:hover > td {
+  background: #f8fafc !important;
+}
+
+/* ─── Status Tags ─────────────────────────────────────────────── */
+.status-tag {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border: none;
+}
+
+/* ─── Action Buttons ──────────────────────────────────────────── */
+.ant-btn-primary {
+  font-weight: 600 !important;
+  letter-spacing: 0.01em;
+}
+
+/* ─── Scrollbar ───────────────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}
+
+/* ─── Net Banner ──────────────────────────────────────────────── */
+.net-banner {
+  background: #0f1629;
+  border-radius: 8px;
+  padding: 14px 20px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.net-label {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.net-value {
+  font-weight: 700;
+  font-size: 16px;
+}
+
+/* ─── Table Card wrapper ──────────────────────────────────────── */
+.table-card {
+  border-radius: 8px !important;
+  border: 1px solid #e5e7eb !important;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04) !important;
+  overflow: hidden;
+}
+
+/* ─── Muted rows (e.g. paused recurring) ─────────────────────── */
+.row-muted td {
+  opacity: 0.45;
+}
+
+/* ─── Empty state ─────────────────────────────────────────────── */
+.empty-state {
+  padding: 48px 24px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ─── Page entry animation ────────────────────────────────────── */
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.page-content {
+  animation: fadeSlideIn 0.22s ease both;
+}
+
+/* ─── KPI card enhanced hover ─────────────────────────────────── */
+.kpi-card {
+  transition: box-shadow 0.2s ease, transform 0.15s ease !important;
+}
+
+.kpi-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.10) !important;
+}
+
+/* ─── Chart card enhanced hover ───────────────────────────────── */
+.chart-card {
+  transition: box-shadow 0.2s ease !important;
+}
+
+.chart-card:hover {
+  box-shadow: 0 4px 16px rgba(0,0,0,0.07) !important;
+}
+
+/* ─── Sidebar menu item transition ───────────────────────────────*/
+.sthyra-menu .ant-menu-item {
+  transition: background 0.15s ease, color 0.15s ease !important;
+}
+
+/* ─── Table row hover transition ─────────────────────────────── */
+.ant-table-tbody > tr {
+  transition: background 0.12s ease;
+}
+
+/* ─── Modal polish ────────────────────────────────────────────── */
+.ant-modal-content {
+  border-radius: 10px !important;
+}
+
+.ant-modal-header {
+  border-radius: 10px 10px 0 0 !important;
+  padding: 18px 24px 14px !important;
+}
+
+.ant-modal-footer {
+  padding: 12px 24px !important;
+}
+
+/* ─── Form label refinement ───────────────────────────────────── */
+.ant-form-item-label > label {
+  font-weight: 600 !important;
+  font-size: 12px !important;
+  color: #374151 !important;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* ─── Primary button glow ─────────────────────────────────────── */
+.ant-btn-primary:not(:disabled):hover {
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.35) !important;
+}
+
+/* ─── Alert refinement ────────────────────────────────────────── */
+.ant-alert {
+  border-radius: 8px !important;
+}
+
+/* ─── Badge pulse for overdue ─────────────────────────────────── */
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.badge-overdue {
+  animation: pulse 2s ease-in-out infinite;
+}
